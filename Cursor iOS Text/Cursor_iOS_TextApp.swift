@@ -1,10 +1,3 @@
-//
-//  Cursor_iOS_TextApp.swift
-//  Cursor iOS Text
-//
-//  Created by Simon Skalicky on 15/2/2026.
-//
-
 import SwiftUI
 import CoreData
 
@@ -14,7 +7,7 @@ struct Cursor_iOS_TextApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            DraftBoardView()
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
